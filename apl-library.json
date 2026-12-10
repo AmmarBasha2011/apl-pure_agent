@@ -3,7 +3,7 @@
  "package": "pure_agent",
  "version": "1.0.0",
  "title": "مكتبة pure_agent للغة APL",
- "description": "مكتبة pure_agent للغة APL. كلمات عربية للغة APL تلف حزمة pure_agent.",
+ "description": "إطار وكلاء بسيط بأسماء عربية: الرسائل والتخزين المؤقت والعميل.",
  "entry": "pure_agent_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",

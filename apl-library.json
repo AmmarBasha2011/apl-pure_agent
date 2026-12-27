@@ -1,20 +1,24 @@
 {
- "name": "pure_agent",
- "package": "pure_agent",
- "version": "1.0.0",
- "title": "مكتبة pure_agent للغة APL",
- "description": "إطار وكلاء بسيط بأسماء عربية: الرسائل والتخزين المؤقت والعميل.",
- "entry": "pure_agent_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "pure_agent"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "pure_agent"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-pure_agent"
+  "name": "pure_agent",
+  "package": "pure_agent",
+  "version": "1.0.0",
+  "title": "مكتبة pure_agent للغة APL",
+  "description": "إطار وكلاء بسيط بأسماء عربية: الرسائل والتخزين المؤقت والعميل. diskcache (~44 KB), PyYAML (~187 KB), openai (~2 MB), tenacity (~31 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "pure_agent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pure_agent",
+    "diskcache",
+    "PyYAML",
+    "openai",
+    "tenacity"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pure_agent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pure_agent"
 }
